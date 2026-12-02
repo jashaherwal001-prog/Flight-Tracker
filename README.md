@@ -1,16 +1,73 @@
-# React + Vite
+# ✈️ React Flight Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Flight Tracker application that allows users to search for flight information using IATA airport codes. The application fetches flight-related details from an external API and displays the results dynamically.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search flights using departure and arrival IATA codes
+- Fetch flight information through API integration
+- Dynamic rendering of API response
+- React Hooks for state and side-effect management
+- Loading and error handling
+- Request cancellation using AbortController
+- Responsive user interface
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- CSS3
+- HTML5
+- REST API
+- Axios / Fetch API (as implemented)
 
-## Expanding the ESLint configuration
+## 📚 React Concepts Implemented
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- useState
+- useEffect
+- API Integration
+- Conditional Rendering
+- AbortController
+- Component-based Architecture
+
+## 💻 Installation & Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd react-flight-tracker
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL provided by Vite in your browser.
+
+## 📸 Screenshots
+
+<!-- Add project screenshots here -->
+
+## 👨‍💻 Author
+
+**Jash Aherwal**
+
+- GitHub: [@jashaherwal001-prog](https://github.com/jashaherwal001-prog)
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
